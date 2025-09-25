@@ -1,2 +1,2 @@
-# quickstop-website
-Official website for Quick-Stop Cyber Cafe — one stop, all services.
+# CodeLab-website
+Official website for QuickStop CodeLab — web.
