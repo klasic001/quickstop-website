@@ -1,2 +1,2 @@
-# CodeLab-website
-Official website for QuickStop CodeLab — web.
+# Quickstop Bot
+First bot test.
